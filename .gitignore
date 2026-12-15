@@ -1,0 +1,9 @@
+.venv/
+
+__pycache__/
+
+.env
+
+scratch_models.py
+
+scratch_hello.py
