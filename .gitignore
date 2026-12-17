@@ -4,6 +4,4 @@ __pycache__/
 
 .env
 
-scratch_models.py
-
-scratch_hello.py
+scratch_*.py
