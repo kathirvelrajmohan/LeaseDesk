@@ -1,4 +1,3 @@
-cat > README.md << 'EOF'
 # LeaseDesk
 
 An AI service for a leasing company's back office. It extracts structured data
