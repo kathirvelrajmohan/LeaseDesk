@@ -7,7 +7,10 @@ authors = [
     { name = "Kathirvel Rajmohan", email = "73568397+kathirvelrajmohan@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
-dependencies = ["google-genai>=3.9.0"]
+dependencies = [
+    "google-genai>=3.9.0",
+    "pydantic>=2.12.5",
+]
 
 [project.scripts]
 leasedesk = "leasedesk:main"
